@@ -1,0 +1,9 @@
+IMAGE FIDELITY
+
+The wallpaper asset at app/src/main/res/drawable-nodpi/wallpaper.jpg is copied byte-for-byte
+from the image supplied by the user. No image enhancement, recoloring, brightness, contrast,
+saturation, tint, color matrix, or alpha overlay is applied by the wallpaper renderer.
+
+The renderer uses bitmap resampling only to fit the live wallpaper surface and to create
+motion overscan. Device display calibration and Android's own wallpaper dimming (if enabled
+by the system, especially on the lock screen) can still affect perceived appearance.
